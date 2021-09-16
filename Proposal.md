@@ -39,7 +39,8 @@ I am looking for our potential users to help us with the evaluation. Questionnai
 * Interaction:
 
 After initial evaluation, The low prototype should be prepared for the next test. A list of tasks requires the user to go through the prototype. Based on user’s feedback, the next process continues to develop the Mid and High fidelity prototype.
-Project Timeline 
+
+# Project Timeline 
 
 --Week 7:
 - Find the requirement
@@ -64,6 +65,6 @@ Project Timeline
 - Final Prototype
 
 
-* Project Risk:
+# Project Risk:
 
 I started focusing on the course late and missing last week with my team because of some personal problems. I have not submitted the completed work of domain research and poster. My team also doesn't want me to join anymore because of less communication and different communication platforms used. They already submitted the project proposal without my name, so I decided to work individually at this time before I could find other people happy for me to work on a team. Moreover, I will catch up and work hard at the rest of this course because I definitely failed on the first two assessments.
