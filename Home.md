@@ -1,3 +1,3 @@
-## Welcome to DigiFit Wiki!
+## Welcome to DigiFit Wiki! 👾💘💫🕹🧚🏻‍♂️
 
 
