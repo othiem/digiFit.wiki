@@ -1,6 +1,3 @@
-# Welcome to DigiFit Wiki!
- ## Research:
+## Welcome to DigiFit Wiki!
 
-## Proposal:
-* [Proposal](Proposal)
 
