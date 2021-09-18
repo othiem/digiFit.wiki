@@ -12,7 +12,7 @@
 
 ## Prototype 1
 
-[Low Prototype]()
+[Low Prototype](https://github.com/othiem/digiFit/wiki/Prototype-1)
 
 [Testing Plan]()
 
