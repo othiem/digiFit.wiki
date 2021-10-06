@@ -21,14 +21,14 @@ After they finish interaction with the prototype, a TAM evaluation paper will se
 | PU4  | Using DigiFit would make it easier to shopping clothes online  |
 | PU5  | DigiFit would enhance my effectiveness on clothes sizing |
 | PU6  | I would find DigFit is useful  |
-| PEOU1  | Content Cell  |
-| PEOU2  | Content Cell  |
-| PEOU3  | Content Cell  |
-| ATT1  | Content Cell  |
-| ATT2  | Content Cell  |
-| ATT3  | Content Cell  |
-| ITO1  | Content Cell  |
-| ITO2  | Content Cell  |
+| PEOU1  | Learning to operate DigiFit would be easy for me  |
+| PEOU2  | I would find it easy to get DigiFit to assist me choose the right clothes size  |
+| PEOU3  | My interaction with DigiFit would be clear and understandable   |
+| ATT1  | I have a favourable opinion on DigiFit app.  |
+| ATT2  | I think it is good for me to use DigiFit app |
+| ATT3  | It is desirable to use DigiFit app  |
+| ITO1  | I will use DigiFit on a regular basis in the future |
+| ITO2  | I will frequently use The Preggy app in the future  |
 | ITO3  | I will strongly recommend others to use DigiFit app  |
 
 
