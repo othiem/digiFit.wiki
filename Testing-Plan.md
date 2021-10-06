@@ -10,3 +10,5 @@ Furthermore, TAM is chosen to be the main evaluation method because it easy to a
 ## Process
 
 Five students in UQ campus will be asked randomly to join the test. I will introduce all the following part to each student agree to participate. Next, participants will be invited to interact with the prototype and they can explore everything in the prototype. I will write note of their behaviour emotions, expression and time they stop at a page. The goal of this is to gain insights from observational data in order to assess whether there are any UI issues need to improve in the prototype.
+
+After they finish interaction with the prototype, a TAM evaluation paper will send to them to complete. The details of TAM evaluation as bellow:
