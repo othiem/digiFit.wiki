@@ -1,0 +1,1 @@
+We received a lot of valuable input after testing prototype 1 using the TAM assessment approach. After evaluating these statistics and feedbacks, we realized that our prototype 1 still had numerous flaws.
