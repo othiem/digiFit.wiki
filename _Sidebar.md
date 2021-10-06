@@ -20,7 +20,7 @@
 
 ## Prototype 2
 
-[High Fidelity Prototype ]()
+[High Fidelity Prototype ](https://github.com/othiem/digiFit/wiki/High-Fedelity-Prototype)
 
 [Testing Plan]()
 
