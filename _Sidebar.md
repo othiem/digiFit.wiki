@@ -14,9 +14,9 @@
 
 [Low Prototype](https://github.com/othiem/digiFit/wiki/Prototype-1)
 
-[Testing Plan]()
+[Testing Plan](https://github.com/othiem/digiFit/wiki/Testing-Plan)
 
-[Testing Round 1]()
+[Testing Round 1 Result]()
 
 ## Prototype 2
 
