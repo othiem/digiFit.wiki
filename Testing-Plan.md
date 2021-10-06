@@ -12,3 +12,23 @@ Furthermore, TAM is chosen to be the main evaluation method because it easy to a
 Five students in UQ campus will be asked randomly to join the test. I will introduce all the following part to each student agree to participate. Next, participants will be invited to interact with the prototype and they can explore everything in the prototype. I will write note of their behaviour emotions, expression and time they stop at a page. The goal of this is to gain insights from observational data in order to assess whether there are any UI issues need to improve in the prototype.
 
 After they finish interaction with the prototype, a TAM evaluation paper will send to them to complete. The details of TAM evaluation as bellow:
+
+|   | Question |
+| ------------- | ------------- |
+| PU1  | I can accomplish signing up and logging in using DigiFit app  |
+| PU2  | Using DigiFit would improve my online shopping experience  |
+| PU3  | DigiFit would enhance my effectiveness on shopping clothes online |
+| PU4  | Using DigiFit would make it easier to shopping clothes online  |
+| PU5  | DigiFit would enhance my effectiveness on clothes sizing |
+| PU6  | I would find DigFit is useful  |
+| PEOU1  | Content Cell  |
+| PEOU2  | Content Cell  |
+| PEOU3  | Content Cell  |
+| ATT1  | Content Cell  |
+| ATT2  | Content Cell  |
+| ATT3  | Content Cell  |
+| ITO1  | Content Cell  |
+| ITO2  | Content Cell  |
+| ITO3  | I will strongly recommend others to use DigiFit app  |
+
+
