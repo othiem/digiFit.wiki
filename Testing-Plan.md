@@ -22,7 +22,7 @@ After they finish interaction with the prototype, a TAM evaluation paper will se
 | PU5  | DigiFit would enhance my effectiveness on clothes sizing |
 | PU6  | I would find DigFit is useful  |
 | PEOU1  | Learning to operate DigiFit would be easy for me  |
-| PEOU2  | I would find it easy to get DigiFit to assist me choose the right clothes size  |
+| PEOU2  | I would find it easy to get DigiFit to assist me choose the right clothes size    |
 | PEOU3  | My interaction with DigiFit would be clear and understandable   |
 | ATT1  | I have a favourable opinion on DigiFit app.  |
 | ATT2  | I think it is good for me to use DigiFit app |
