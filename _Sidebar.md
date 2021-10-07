@@ -22,7 +22,7 @@
 
 [High Fidelity Prototype ](https://github.com/othiem/digiFit/wiki/High-Fedelity-Prototype)
 
-[Testing Plan]()
+[Testing Plan](https://github.com/othiem/digiFit/wiki/Testing-Plan-2)
 
 [Testing Round 2]()
 
