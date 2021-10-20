@@ -28,7 +28,7 @@
 
 ## Showcase
 
-[Poster] ()
+[Poster](https://github.com/othiem/digiFit/wiki/Poster)
 
 
 
