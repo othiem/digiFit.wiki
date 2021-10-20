@@ -1,0 +1,1 @@
+We described DigiFit's concept and design flow in the poster. First, we discovered several issues through a review of the literature. We selected the design method based on these issues. Furthermore, we placed the primary functional interface in the centre of the poster in the final prototype. Finally, we prepare for future work and make future development of our apps feasible.
