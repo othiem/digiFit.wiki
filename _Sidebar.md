@@ -16,7 +16,7 @@
 
 [Testing Plan](https://github.com/othiem/digiFit/wiki/Testing-Plan)
 
-[Testing Round 1 Result]()
+[Testing Round 1 Result](https://github.com/othiem/digiFit/wiki/Testing-Round-1-Result)
 
 ## Prototype 2
 
